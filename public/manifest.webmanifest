@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest",
+  "id": "9a1c77bb-43ff-58da-c909-160252f79a83",
+  "name": "Muf.",
+  "short_name": "Ruang singgah pikiran, kegelisahan, dan pemahaman.",
+  "description": "hi. manusia lain biasanya memanggil dengan nama muflih. blog ini adalah ruang singgah—tempat pikiran, kegelisahan, dan pemahaman dirangkai perlahan lewat tulisan. bukan untuk merasa paling tahu, tapi karena menulis ternyata tidak sesederhana yang dibayangkan. pada akhirnya, jika gajah meninggalkan gading, maka manusia meninggalkan tulisan.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/index.html?source=pwa",
+  "display": "fullscreen",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "orientation": "natural",
+  "shortcuts": [  
+    {
+      "name": "Beranda",
+      "short_name" : "home",
+      "url": "/"
+    } ,
+    {
+      "name": "Tulisan",
+      "short_name" : "posts",
+      "url": "/posts/"
+    } ,
+    {
+      "name": "Kontak",
+      "short_name" : "contact",
+      "url": "/contact/"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
+

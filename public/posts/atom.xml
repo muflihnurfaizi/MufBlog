@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="id" xml:base="http://localhost:1313/">
+    <title>Posts - Muf.</title>
+    <subtitle type="html"><![CDATA[hi. manusia lain biasanya memanggil dengan nama muflih. blog ini adalah ruang singgah—tempat pikiran, kegelisahan, dan pemahaman dirangkai perlahan lewat tulisan. bukan untuk merasa paling tahu, tapi karena menulis ternyata tidak sesederhana yang dibayangkan. pada akhirnya, jika gajah meninggalkan gading, maka manusia meninggalkan tulisan.]]></subtitle>
+    <link href="/posts/" rel="alternate" type="text/html" title="html" />
+    <link href="/posts/rss.xml" rel="alternate" type="application/rss+xml" title="rss" />
+    <link href="/posts/atom.xml" rel="self" type="text/xml" title="atom" />
+    <link href="/posts/feed.json" rel="alternate" type="application/feed+json" title="jsonfeed" />
+    <icon>http://localhost:1313/img/open-graph-logo_hu_cfda06ea0adc9739.png</icon>
+    <logo>http://localhost:1313/img/open-graph-logo_hu_cfda06ea0adc9739.png</logo>
+    <author>
+        <name>Muhammad Muflih Nurfaizi</name>
+        
+    </author>
+    <generator uri="https://gohugo.io" version="0.155.2">Hugo</generator>
+    <updated>2026-02-07T20:00:00+07:00</updated>
+    <id>urn:uuid:6d116a4d-807d-53e3-09c2-1fde53eae16b</id>
+    <entry>
+        
+        <category term="posts" />
+        
+            
+            <category term="IEC 61850" x="y" />
+            
+        
+            
+            <category term="Gardu Digital" x="y" />
+            
+        
+        <link rel="alternate" type="type/html" href="http://localhost:1313/posts/pengenalan-iec61850/?utm_source=atom_feed" />
+        <title type="html"><![CDATA[Pengenalan IEC 61850]]></title>
+        
+        
+        
+            <link href="http://localhost:1313/posts/arsitektur-gardu-digital/?utm_source=atom_feed" rel="related" type="text/html" title="Arsitektur Gardu Digital" />
+        
+            <link href="http://localhost:1313/posts/manfaat-gardu-digital/?utm_source=atom_feed" rel="related" type="text/html" title="Manfaat Gardu Digital" />
+        
+        <published>2026-02-07T19:57:44+07:00</published>
+        <updated>2026-02-07T19:57:44+07:00</updated>
+        <id>urn:uuid:e2a6367b-591d-5616-6978-90eb2458fe8e</id>
+        
+        <summary type="html"><![CDATA[<p>Ini adalah tulisan pertama saya tentang IEC 61850. Standar ini merupakan fondasi dari gardu digital modern. Dalam tulisan ini, kita akan membahas dasar-dasar IEC 61850 dan mengapa standar ini sangat penting dalam sistem otomasi gardu induk.</p>]]></summary>
+    </entry>
+    <entry>
+        
+        <category term="posts" />
+        
+            
+            <category term="Gardu Digital" x="y" />
+            
+        
+            
+            <category term="Manfaat" x="y" />
+            
+        
+        <link rel="alternate" type="type/html" href="http://localhost:1313/posts/manfaat-gardu-digital/?utm_source=atom_feed" />
+        <title type="html"><![CDATA[Manfaat Gardu Digital]]></title>
+        
+        
+        
+            <link href="http://localhost:1313/posts/arsitektur-gardu-digital/?utm_source=atom_feed" rel="related" type="text/html" title="Arsitektur Gardu Digital" />
+        
+            <link href="http://localhost:1313/posts/pengenalan-iec61850/?utm_source=atom_feed" rel="related" type="text/html" title="Pengenalan IEC 61850" />
+        
+        <published>2026-02-07T19:57:44+07:00</published>
+        <updated>2026-02-07T19:57:44+07:00</updated>
+        <id>urn:uuid:d7e7a4b4-9ced-5b02-c9b6-315c0a2e2d2f</id>
+        
+        <summary type="html"><![CDATA[<p>Mengapa kita perlu beralih ke gardu digital? Tulisan ini akan membahas berbagai manfaat yang ditawarkan oleh gardu digital, mulai dari peningkatan keandalan, efisiensi operasional, hingga kemudahan dalam pemeliharaan dan analisis data.</p>]]></summary>
+    </entry>
+    <entry>
+        
+        <category term="posts" />
+        
+            
+            <category term="Gardu Digital" x="y" />
+            
+        
+            
+            <category term="Arsitektur" x="y" />
+            
+        
+        <link rel="alternate" type="type/html" href="http://localhost:1313/posts/arsitektur-gardu-digital/?utm_source=atom_feed" />
+        <title type="html"><![CDATA[Arsitektur Gardu Digital]]></title>
+        
+        
+        
+            <link href="http://localhost:1313/posts/manfaat-gardu-digital/?utm_source=atom_feed" rel="related" type="text/html" title="Manfaat Gardu Digital" />
+        
+            <link href="http://localhost:1313/posts/pengenalan-iec61850/?utm_source=atom_feed" rel="related" type="text/html" title="Pengenalan IEC 61850" />
+        
+        <published>2026-02-07T19:57:44+07:00</published>
+        <updated>2026-02-07T19:57:44+07:00</updated>
+        <id>urn:uuid:3368fe3b-fc25-5a79-89ba-68f423e777b0</id>
+        
+        <summary type="html"><![CDATA[<p>Gardu digital memiliki arsitektur yang berbeda dengan gardu konvensional. Dalam tulisan ini, kita akan menjelajahi komponen-komponen utama dari arsitektur gardu digital, termasuk process bus, station bus, dan peran IED (Intelligent Electronic Devices).</p>]]></summary>
+    </entry>
+</feed>

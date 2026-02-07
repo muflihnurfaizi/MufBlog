@@ -1,0 +1,38 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Posts - Muf.",
+  "home_page_url": "http://localhost:1313/?utm_source=json_feed",
+  
+  "description": "hi. manusia lain biasanya memanggil dengan nama muflih. blog ini adalah ruang singgah—tempat pikiran, kegelisahan, dan pemahaman dirangkai perlahan lewat tulisan. bukan untuk merasa paling tahu, tapi karena menulis ternyata tidak sesederhana yang dibayangkan. pada akhirnya, jika gajah meninggalkan gading, maka manusia meninggalkan tulisan.",
+  "icon": "http://localhost:1313/img/open-graph-logo_hu_cfda06ea0adc9739.png",
+  "favicon": "http://localhost:1313/img/open-graph-logo_hu_cfda06ea0adc9739.png",
+  "authors": [
+    {
+      "name": "Muhammad Muflih Nurfaizi"
+    }
+  ],
+  "language" : "id",
+  "items": [
+    {
+      "id": "e2a6367b-591d-5616-6978-90eb2458fe8e",
+      "url": "http://localhost:1313/posts/pengenalan-iec61850/?utm_source=json_feed",
+      "title": "Pengenalan IEC 61850",
+      "summary": "Ini adalah tulisan pertama saya tentang IEC 61850. Standar ini merupakan fondasi dari gardu digital modern. Dalam tulisan ini, kita akan membahas dasar-dasar IEC 61850 dan mengapa standar ini sangat penting dalam sistem otomasi gardu induk.",
+      "date_published": "2026-02-07T19:57:44+07:00"
+    },
+    {
+      "id": "d7e7a4b4-9ced-5b02-c9b6-315c0a2e2d2f",
+      "url": "http://localhost:1313/posts/manfaat-gardu-digital/?utm_source=json_feed",
+      "title": "Manfaat Gardu Digital",
+      "summary": "Mengapa kita perlu beralih ke gardu digital? Tulisan ini akan membahas berbagai manfaat yang ditawarkan oleh gardu digital, mulai dari peningkatan keandalan, efisiensi operasional, hingga kemudahan dalam pemeliharaan dan analisis data.",
+      "date_published": "2026-02-07T19:57:44+07:00"
+    },
+    {
+      "id": "3368fe3b-fc25-5a79-89ba-68f423e777b0",
+      "url": "http://localhost:1313/posts/arsitektur-gardu-digital/?utm_source=json_feed",
+      "title": "Arsitektur Gardu Digital",
+      "summary": "Gardu digital memiliki arsitektur yang berbeda dengan gardu konvensional. Dalam tulisan ini, kita akan menjelajahi komponen-komponen utama dari arsitektur gardu digital, termasuk process bus, station bus, dan peran IED (Intelligent Electronic Devices).",
+      "date_published": "2026-02-07T19:57:44+07:00"
+    }
+  ]
+}

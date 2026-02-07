@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+    xmlns:media="http://search.yahoo.com/mrss/"
+    xml:lang="id"
+    xml:base="http://localhost:1313/">
+    <channel>
+        <title>Tags - Muf.</title>
+        <link>http://localhost:1313/tags/</link>
+        <description>hi. manusia lain biasanya memanggil dengan nama muflih. blog ini adalah ruang singgah—tempat pikiran, kegelisahan, dan pemahaman dirangkai perlahan lewat …</description>
+        <generator>Hugo 0.155.2</generator>
+        <language>id</language>
+        <lastBuildDate>Sat, 07 Feb 2026 20:00:00 +0700</lastBuildDate>
+        <atom:link href="/tags/" rel="alternate" type="text/html" title="html" />
+        <atom:link href="/tags/rss.xml" rel="alternate" type="application/rss+xml" title="rss" />
+        <item>
+            <title>Arsitektur</title>
+            <link>http://localhost:1313/tags/arsitektur/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>tags</category>
+            <guid isPermaLink="false">8a7ea284b4f4e5e04115efc444591630</guid>
+            <description></description>
+        </item>
+    
+        <item>
+            <title>Gardu Digital</title>
+            <link>http://localhost:1313/tags/gardu-digital/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>tags</category>
+            <guid isPermaLink="false">12753c00adc283d7edeccbcb812d0a77</guid>
+            <description></description>
+        </item>
+    
+        <item>
+            <title>IEC 61850</title>
+            <link>http://localhost:1313/tags/iec-61850/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>tags</category>
+            <guid isPermaLink="false">bef39b6fb71bc35001e59d5fd4209def</guid>
+            <description></description>
+        </item>
+    
+        <item>
+            <title>Manfaat</title>
+            <link>http://localhost:1313/tags/manfaat/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>tags</category>
+            <guid isPermaLink="false">5c22e24d1a0c2689daaf8293417a71ff</guid>
+            <description></description>
+        </item>
+    
+    </channel>
+</rss>

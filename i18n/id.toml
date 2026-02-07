@@ -1,0 +1,11 @@
+[your_name]
+other = "Nama Anda"
+
+[email_address]
+other = "Alamat Email"
+
+[message]
+other = "Pesan"
+
+[send]
+other = "Kirim"

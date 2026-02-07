@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+    xmlns:media="http://search.yahoo.com/mrss/"
+    xml:lang="id"
+    xml:base="http://localhost:1313/">
+    <channel>
+        <title>Posts - Muf.</title>
+        <link>http://localhost:1313/posts/</link>
+        <description>hi. manusia lain biasanya memanggil dengan nama muflih. blog ini adalah ruang singgah—tempat pikiran, kegelisahan, dan pemahaman dirangkai perlahan lewat …</description>
+        <generator>Hugo 0.155.2</generator>
+        <language>id</language>
+        <lastBuildDate>Sat, 07 Feb 2026 20:00:00 +0700</lastBuildDate>
+        <atom:link href="/posts/" rel="alternate" type="text/html" title="html" />
+        <atom:link href="/posts/rss.xml" rel="alternate" type="application/rss+xml" title="rss" />
+        <atom:link href="/posts/atom.xml" rel="alternate" type="text/xml" title="atom" />
+        <atom:link href="/posts/feed.json" rel="alternate" type="application/feed+json" title="jsonfeed" />
+        <item>
+            <title>Pengenalan IEC 61850</title>
+            <link>http://localhost:1313/posts/pengenalan-iec61850/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>posts</category>
+            <category>IEC 61850</category>
+            <category>Gardu Digital</category>
+            <guid isPermaLink="false">1d5022437734eca6acc37699ec54acaf</guid>
+            <description>&lt;p&gt;Ini adalah tulisan pertama saya tentang IEC 61850. Standar ini merupakan fondasi dari gardu digital modern. Dalam tulisan ini, kita akan membahas dasar-dasar IEC 61850 dan mengapa standar ini sangat penting dalam sistem otomasi gardu induk.&lt;/p&gt;</description>
+        </item>
+    
+        <item>
+            <title>Manfaat Gardu Digital</title>
+            <link>http://localhost:1313/posts/manfaat-gardu-digital/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>posts</category>
+            <category>Gardu Digital</category>
+            <category>Manfaat</category>
+            <guid isPermaLink="false">5f95a4403e4afc9f4d5e7ffb9bbb8d58</guid>
+            <description>&lt;p&gt;Mengapa kita perlu beralih ke gardu digital? Tulisan ini akan membahas berbagai manfaat yang ditawarkan oleh gardu digital, mulai dari peningkatan keandalan, efisiensi operasional, hingga kemudahan dalam pemeliharaan dan analisis data.&lt;/p&gt;</description>
+        </item>
+    
+        <item>
+            <title>Arsitektur Gardu Digital</title>
+            <link>http://localhost:1313/posts/arsitektur-gardu-digital/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>posts</category>
+            <category>Gardu Digital</category>
+            <category>Arsitektur</category>
+            <guid isPermaLink="false">f362f613f1c17575ec2afd289595d4de</guid>
+            <description>&lt;p&gt;Gardu digital memiliki arsitektur yang berbeda dengan gardu konvensional. Dalam tulisan ini, kita akan menjelajahi komponen-komponen utama dari arsitektur gardu digital, termasuk process bus, station bus, dan peran IED (Intelligent Electronic Devices).&lt;/p&gt;</description>
+        </item>
+    
+    </channel>
+</rss>

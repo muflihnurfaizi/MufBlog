@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+    xmlns:media="http://search.yahoo.com/mrss/"
+    xml:lang="id"
+    xml:base="http://localhost:1313/">
+    <channel>
+        <title> - Muf.</title>
+        <link>http://localhost:1313/tags/iec-61850/</link>
+        <description>hi. manusia lain biasanya memanggil dengan nama muflih. blog ini adalah ruang singgah—tempat pikiran, kegelisahan, dan pemahaman dirangkai perlahan lewat …</description>
+        <generator>Hugo 0.155.2</generator>
+        <language>id</language>
+        <lastBuildDate>Sat, 07 Feb 2026 20:00:00 +0700</lastBuildDate>
+        <atom:link href="/tags/iec-61850/" rel="alternate" type="text/html" title="html" />
+        <atom:link href="/tags/iec-61850/rss.xml" rel="alternate" type="application/rss+xml" title="rss" />
+        <item>
+            <title>Pengenalan IEC 61850</title>
+            <link>http://localhost:1313/posts/pengenalan-iec61850/?utm_source=rss_feed</link>
+            <pubDate>Sat, 07 Feb 2026 19:57:44 +0700</pubDate>
+            
+            <category>posts</category>
+            <category>IEC 61850</category>
+            <category>Gardu Digital</category>
+            <guid isPermaLink="false">1d5022437734eca6acc37699ec54acaf</guid>
+            <description>&lt;p&gt;Ini adalah tulisan pertama saya tentang IEC 61850. Standar ini merupakan fondasi dari gardu digital modern. Dalam tulisan ini, kita akan membahas dasar-dasar IEC 61850 dan mengapa standar ini sangat penting dalam sistem otomasi gardu induk.&lt;/p&gt;</description>
+        </item>
+    
+    </channel>
+</rss>
